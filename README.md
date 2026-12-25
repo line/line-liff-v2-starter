@@ -1,10 +1,10 @@
 # LIFF Starter
 
-LIFF Starter is a good starter template can help you understand how to integrate LIFF into your own development environment.
+LIFF Starter is a good starter template that can help you understand how to integrate LIFF into your own development environment.
 
 You can check the source code and modify it to implement some cool stuff with LIFF API.
 
-## Getting Start
+## Getting Started
 
 Install dependencies
 
@@ -56,7 +56,7 @@ $ netlify deploy
 
 5. Create your site name and choose the source path `dist` to deploy.
 
-6. You can see the stating(draft) site URL, once you confirm it you can deploy it to production stie.
+6. You can see the staging(draft) site URL, once you confirm it you can deploy it to the production site.
 
 ```sh
 $ netlify deploy --prod
@@ -64,7 +64,7 @@ $ netlify deploy --prod
 
 ## Demo site
 
-You can also check official site before you trying it.
+You can also check the official site before trying it.
 
 https://liff-starter.netlify.app
 
